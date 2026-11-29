@@ -1,58 +1,99 @@
 <div align="center">
 
-<!-- 动态打字机欢迎语 -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Brick+Worker+%F0%9F%91%8B;Brick+worker+in+Shenzhen%2C+keep+building.;Building+useful+%26+fun+little+apps." alt="Typing SVG" />
+<!-- 顶部动态渐变波浪 SVG 横幅（含个人标识） -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:EC4899&height=210&section=header&text=%E6%B7%B1%E5%9C%B3%E7%A0%96%E5%B7%A5%20%C2%B7%20Brick%20Worker&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Brick%20worker%20in%20Shenzhen%2C%20keep%20building.%20%7C%20%40linhong-cn&descAlignY=58&descSize=15" width="100%" alt="深圳砖工 · Brick Worker" />
+
+<p>坐标深圳的独立折腾者，用代码做一点轻巧、实用的小应用。</p>
+
+<p>
+  <a href="https://space.bilibili.com/1064646720" title="B站 - 深圳砖工">
+    <img src="https://cdn.simpleicons.org/bilibili/FB7299" width="22" height="22" alt="B站-深圳砖工" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.zhihu.com/people/szbrickworker" title="知乎 - 深圳砖工">
+    <img src="https://cdn.simpleicons.org/zhihu/0084FF" width="22" height="22" alt="知乎-深圳砖工" />
+  </a>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/wechat/07C160" width="22" height="22" title="微信公众号：深圳砖工 (sz_brickwork)" alt="微信公众号-深圳砖工" />
+  <sub><code>sz_brickwork</code></sub>
+</p>
 
 </div>
 
-### 👋 关于我 / About Me
-- 🏗️ 坐标深圳，持续构建实用、有趣的小应用（*Brick worker in Shenzhen, keep building.*）
-- 💡 关注效率工具、教育辅助应用与轻量级 Web/App 产品落地
-- 📫 欢迎通过 GitHub Issues 与我交流想法
+# 🏗️ 深圳砖工 · Brick Worker
+
+**Brick worker in Shenzhen, keep building.**  
+坐标深圳的独立折腾者，用代码做一点轻巧、实用的小应用。
+
+<p>
+  <a href="https://space.bilibili.com/1064646720" title="B站 - 深圳砖工">
+    <img src="https://cdn.simpleicons.org/bilibili/FB7299" width="22" height="22" alt="B站-深圳砖工" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.zhihu.com/people/szbrickworker" title="知乎 - 深圳砖工">
+    <img src="https://cdn.simpleicons.org/zhihu/0084FF" width="22" height="22" alt="知乎-深圳砖工" />
+  </a>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/wechat/07C160" width="22" height="22" title="微信公众号：深圳砖工 (sz_brickwork)" alt="微信公众号-深圳砖工" />
+  <sub><code>sz_brickwork</code></sub>
+</p>
+
+</div>
 
 ---
 
-### 🚀 我开发的小应用 / Featured Apps
+### ✨ 我做的小应用 / Featured Apps
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🌟 深词光 (ShenWordAtlas)</h3>
-      <p>专为深圳小朋友设计的辅助学单词小应用，让背单词更轻松直观。</p>
+      <p>为深圳小朋友设计的辅助学单词小应用，让日常背词更直观、少点压力。</p>
       <p>
         <a href="https://sz-grade-atlas.app.workbuddy.host/?sharecode=2D3VMYQIBK">
           <img src="https://img.shields.io/badge/🚀_在线体验-0EA5E9?style=for-the-badge" alt="在线体验" />
         </a>
         <a href="https://github.com/linhong-cn/shenwordaltas">
-          <img src="https://img.shields.io/badge/📦_查看源码-1E293B?style=for-the-badge&logo=github" alt="查看源码" />
+          <img src="https://img.shields.io/badge/📦_仓库主页-334155?style=for-the-badge&logo=github" alt="仓库主页" />
         </a>
       </p>
-      <!-- 建议后续在仓库放一张截图，取消下面这行注释即可展示 -->
-      <!-- <img src="./assets/shenwordatlas-preview.png" alt="深词光预览" width="100%" /> -->
+      <!-- 上传截图到仓库 assets/ 目录后，取消下面注释即可展示 -->
+      <!-- <img src="./assets/shenwordatlas.png" alt="深词光界面预览" width="100%" /> -->
     </td>
     <td width="50%" valign="top">
-      <h3>🛠️ 更多小应用开发中...</h3>
-      <p>持续打磨新的灵感与工具，敬请期待。</p>
+      <h3>🌸 樱词光 (SakuraWordAtlas)</h3>
+      <p>轻量级单词学习与记忆小应用，打开即用，随时随地巩固词汇。</p>
       <p>
-        <a href="https://github.com/linhong-cn?tab=repositories">
-          <img src="https://img.shields.io/badge/查看全部仓库-64748B?style=for-the-badge" alt="全部仓库" />
+        <a href="https://sakura-word-atlas.app.workbuddy.host/?sharecode=N2RMHPYIWA">
+          <img src="https://img.shields.io/badge/🚀_在线体验-EC4899?style=for-the-badge" alt="在线体验" />
         </a>
       </p>
+      <!-- 上传截图到仓库 assets/ 目录后，取消下面注释即可展示 -->
+      <!-- <img src="./assets/sakurawordatlas.png" alt="樱词光界面预览" width="100%" /> -->
     </td>
   </tr>
 </table>
 
 ---
 
-### 🧰 技术栈 / Tech Stack
-<!-- 按你实际使用的技术栈修改 icons= 后面的列表，参考 https://skillicons.dev -->
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,python,git" alt="Tech Stack" />
-</p>
+### 🛠️ 近期在打磨 / What's New
+- 🌱 持续优化 **深词光** 的词库体验与小朋友使用交互
+- 🌸 迭代 **樱词光** 的轻量记忆流程
+- ✍️ 在 B 站 & 知乎分享独立开发与日常折腾过程
 
 ---
 
-### 📊 GitHub 概览
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=linhong-cn&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-</p>
+### 💬 交流与反馈 / Feedback
+如果你在使用「深词光」或「樱词光」时遇到问题，或者有好点子想一起交流：
+
+- 💡 **功能建议 / 问题反馈**：[点击这里给我留言 (GitHub Issues)](https://github.com/linhong-cn/linhong-cn/issues/new)
+- 📱 **微信公众号**：搜索 **`深圳砖工`** 或 **`sz_brickwork`**
+
+<!-- 上传二维码图片到仓库 assets/wechat-qr.png 后，取消下面注释即可启用折叠二维码 -->
+<!--
+<details>
+<summary>📷 点击展开微信公众号二维码</summary>
+<br />
+<img src="./assets/wechat-qr.png" width="180" alt="微信公众号：深圳砖工" />
+</details>
+-->
