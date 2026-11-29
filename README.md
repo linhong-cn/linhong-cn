@@ -20,26 +20,6 @@
 
 </div>
 
-# 🏗️ 深圳砖工 · Brick Worker
-
-**Brick worker in Shenzhen, keep building.**  
-坐标深圳的独立折腾者，用代码做一点轻巧、实用的小应用。
-
-<p>
-  <a href="https://space.bilibili.com/1064646720" title="B站 - 深圳砖工">
-    <img src="https://cdn.simpleicons.org/bilibili/FB7299" width="22" height="22" alt="B站-深圳砖工" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.zhihu.com/people/szbrickworker" title="知乎 - 深圳砖工">
-    <img src="https://cdn.simpleicons.org/zhihu/0084FF" width="22" height="22" alt="知乎-深圳砖工" />
-  </a>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/wechat/07C160" width="22" height="22" title="微信公众号：深圳砖工 (sz_brickwork)" alt="微信公众号-深圳砖工" />
-  <sub><code>sz_brickwork</code></sub>
-</p>
-
-</div>
-
 ---
 
 ### ✨ 我做的小应用 / Featured Apps
@@ -62,7 +42,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>🌸 樱词光 (SakuraWordAtlas)</h3>
-      <p>轻量级单词学习与记忆小应用，打开即用，随时随地巩固词汇。</p>
+      <p>专为日语学习者设计的轻量级单词记忆小应用，打开即用，随时随地背日语词。</p>
       <p>
         <a href="https://sakura-word-atlas.app.workbuddy.host/?sharecode=N2RMHPYIWA">
           <img src="https://img.shields.io/badge/🚀_在线体验-EC4899?style=for-the-badge" alt="在线体验" />
@@ -78,7 +58,7 @@
 
 ### 🛠️ 近期在打磨 / What's New
 - 🌱 持续优化 **深词光** 的词库体验与小朋友使用交互
-- 🌸 迭代 **樱词光** 的轻量记忆流程
+- 🌸 迭代 **樱词光** 的日语词库与轻量记忆流程
 - ✍️ 在 B 站 & 知乎分享独立开发与日常折腾过程
 
 ---
