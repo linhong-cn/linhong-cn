@@ -1,26 +1,35 @@
 <div align="center">
 
-<!-- 顶部动态渐变波浪 SVG 横幅（含个人标识） -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:EC4899&height=210&section=header&text=%E6%B7%B1%E5%9C%B3%E7%A0%96%E5%B7%A5%20%C2%B7%20Brick%20Worker&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Brick%20worker%20in%20Shenzhen%2C%20keep%20building.%20%7C%20%40linhong-cn&descAlignY=58&descSize=15" width="100%" alt="深圳砖工 · Brick Worker" />
+<!-- 顶部横幅：本地生成，1600×520，暗色 + 砖墙纹理，随 README 宽度缩放 -->
+<a href="https://linhong-cn.github.io/">
+  <img src="https://raw.githubusercontent.com/linhong-cn/linhong-cn/main/assets/hero.jpg" width="100%" alt="深圳砖工 · Brick Worker · keep building" />
+</a>
 
-<p>坐标深圳的独立折腾者，用代码做一点轻巧、实用的小应用。</p>
+<!-- 打字机副标题 -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=22D3EE&background=05070D00&center=true&vCenter=true&width=780&height=42&lines=%E7%94%A8%E4%BB%A3%E7%A0%81%E5%81%9A%E4%B8%80%E7%82%B9%E8%BD%BB%E5%B7%A7%E3%80%81%E5%AE%9E%E7%94%A8%E7%9A%84%E5%B0%8F%E5%BA%94%E7%94%A8;Small+useful+apps%2C+built+brick+by+brick;Hugo+%2B+OINK+%E2%80%94+%E5%85%A8%E6%96%87%E6%90%9C%E7%B4%A2+%C2%B7+%E4%B8%AD%E8%8B%B1%E5%8F%8C%E8%AF%AD+%C2%B7+%E5%85%AD%E5%A5%97%E5%A4%96%E8%A7%82" alt="typing subtitle" />
 
-<p>
-  <a href="https://space.bilibili.com/1064646720" title="B站 - 深圳砖工">
-    <img src="https://cdn.simpleicons.org/bilibili/FB7299" width="22" height="22" alt="B站-深圳砖工" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.zhihu.com/people/szbrickworker" title="知乎 - 深圳砖工">
-    <img src="https://cdn.simpleicons.org/zhihu/0084FF" width="22" height="22" alt="知乎-深圳砖工" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://linhong-cn.github.io/" title="个人站点 - linhong-cn.github.io">
-    <img src="https://cdn.simpleicons.org/googlechrome/0EA5E9" width="22" height="22" alt="个人站点" />
-  </a>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/wechat/07C160" width="22" height="22" title="微信公众号：深圳砖工 (sz_brickwork)" alt="微信公众号-深圳砖工" />
-  <sub><code>sz_brickwork</code></sub>
-</p>
+<br />
+
+<a href="https://space.bilibili.com/1064646720" title="B站 - 深圳砖工">
+  <img src="https://cdn.simpleicons.org/bilibili/FB7299" width="24" height="24" alt="B站-深圳砖工" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.zhihu.com/people/szbrickworker" title="知乎 - 深圳砖工">
+  <img src="https://cdn.simpleicons.org/zhihu/0084FF" width="24" height="24" alt="知乎-深圳砖工" />
+</a>
+&nbsp;&nbsp;
+<a href="https://linhong-cn.github.io/" title="个人站点 - linhong-cn.github.io">
+  <img src="https://cdn.simpleicons.org/googlechrome/0EA5E9" width="24" height="24" alt="个人站点" />
+</a>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/wechat/07C160" width="24" height="24" title="微信公众号：深圳砖工 (sz_brickwork)" alt="微信公众号-深圳砖工" />
+<sub><code>sz_brickwork</code></sub>
+
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=linhong-cn&label=PROFILE+VIEWS&style=flat-square&color=22d3ee" alt="profile views" />
+<img src="https://img.shields.io/github/followers/linhong-cn?label=FOLLOWERS&style=flat-square&color=8b5cf6&labelColor=0d1117" alt="followers" />
+<img src="https://img.shields.io/badge/FOCUS-BRICK%20%C3%97%20CODE-fb923c?style=flat-square&labelColor=0d1117" alt="focus" />
 
 </div>
 
@@ -28,31 +37,30 @@
 
 ### 🌐 个人站点 / Personal Site
 
-<table>
-  <tr>
-    <td width="46%" valign="top">
-      <a href="https://linhong-cn.github.io/">
-        <img src="https://linhong-cn.github.io/images/social-card.png" alt="深圳砖工 · 个人站" width="100%" />
-      </a>
-    </td>
-    <td width="54%" valign="top">
-      <h3><a href="https://linhong-cn.github.io/">深圳砖工</a></h3>
-      <p>把做小应用时的想法、踩过的坑和长期有用的备忘沉淀下来的地方。中英双语，用 Hugo + OINK 搭，全文搜索，深浅色与六套外观可切换。</p>
-      <p>
-        <a href="https://linhong-cn.github.io/">
-          <img src="https://img.shields.io/badge/🌐_访问站点-0EA5E9?style=for-the-badge" alt="访问站点" />
-        </a>
-        <a href="https://linhong-cn.github.io/blog/">
-          <img src="https://img.shields.io/badge/📝_博客-334155?style=for-the-badge" alt="博客" />
-        </a>
-        <a href="https://linhong-cn.github.io/notes/">
-          <img src="https://img.shields.io/badge/📚_笔记-6366F1?style=for-the-badge" alt="笔记" />
-        </a>
-      </p>
-      <p><sub>站点源码：<a href="https://github.com/linhong-cn/linhong-cn.github.io">linhong-cn/linhong-cn.github.io</a> ｜ 英文版：<a href="https://linhong-cn.github.io/en/">Brick Worker</a></sub></p>
-    </td>
-  </tr>
-</table>
+<a href="https://linhong-cn.github.io/">
+  <img src="https://raw.githubusercontent.com/linhong-cn/linhong-cn/main/assets/panel.jpg" width="100%" alt="个人站：博客按年份归档、笔记双栏、离线全文搜索、六套外观" />
+</a>
+
+**深圳砖工** — 把做小应用时的想法、踩过的坑和长期有用的备忘沉淀下来的地方。中英双语，Hugo + OINK 构建，浏览器端全文搜索，深浅色与六套外观可切换。
+
+<div align="center">
+
+<a href="https://linhong-cn.github.io/">
+  <img src="https://img.shields.io/badge/🌐_进入站点-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="访问站点" />
+</a>
+<a href="https://linhong-cn.github.io/blog/">
+  <img src="https://img.shields.io/badge/📝_博客-334155?style=for-the-badge" alt="博客" />
+</a>
+<a href="https://linhong-cn.github.io/notes/">
+  <img src="https://img.shields.io/badge/📚_笔记-6366F1?style=for-the-badge" alt="笔记" />
+</a>
+<a href="https://linhong-cn.github.io/en/">
+  <img src="https://img.shields.io/badge/EN-English-EC4899?style=for-the-badge" alt="英文版" />
+</a>
+
+<sub>源码 <a href="https://github.com/linhong-cn/linhong-cn.github.io">linhong-cn/linhong-cn.github.io</a> ｜ 每次 push 由 GitHub Actions 自动构建发布</sub>
+
+</div>
 
 ---
 
@@ -71,7 +79,7 @@
           <img src="https://img.shields.io/badge/📦_仓库主页-334155?style=for-the-badge&logo=github" alt="仓库主页" />
         </a>
       </p>
-      <!-- 上传截图到仓库 assets/ 目录后，取消下面注释即可展示 -->
+      <!-- 上传截图到 assets/ 目录后，取消下面注释即可展示 -->
       <!-- <img src="./assets/shenwordatlas.png" alt="深词光界面预览" width="100%" /> -->
     </td>
     <td width="50%" valign="top">
@@ -82,7 +90,7 @@
           <img src="https://img.shields.io/badge/🚀_在线体验-EC4899?style=for-the-badge" alt="在线体验" />
         </a>
       </p>
-      <!-- 上传截图到仓库 assets/ 目录后，取消下面注释即可展示 -->
+      <!-- 上传截图到 assets/ 目录后，取消下面注释即可展示 -->
       <!-- <img src="./assets/sakurawordatlas.png" alt="樱词光界面预览" width="100%" /> -->
     </td>
   </tr>
@@ -90,20 +98,41 @@
 
 ---
 
+### 🧱 这套站点怎么搭的 / Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=hugo,typescript,nodejs,js,python,go,git,github,githubactions,vscode,markdown,linux&theme=dark&perline=12" alt="stack" />
+
+</div>
+
+| 层 | 选择 | 为什么 |
+| --- | --- | --- |
+| 生成器 | **Hugo** 0.171（extended 不需要） | 单二进制，构建 0.4 秒，无 Node 依赖 |
+| 主题 | **OINK** 1.8（Hugo Module 固定版本） | 双语、离线搜索、六套外观开箱即用 |
+| 托管 | **GitHub Pages** + Actions | push 即发，源必须是 `GitHub Actions` 而非 legacy |
+| 定制 | 一个覆盖模板 + 一个 CSS 文件 | 博客按年份分组是本站自有，主题无此功能 |
+
+---
+
 ### 🛠️ 近期在打磨 / What's New
+
 - 🌱 持续优化 **深词光** 的词库体验与小朋友使用交互
 - 🌸 迭代 **樱词光** 的日语词库与轻量记忆流程
+- 📝 个人站博客列表改为**按年份归档**，单页读完所有文章
 - ✍️ 在 B 站 & 知乎分享独立开发与日常折腾过程
 
 ---
 
 ### 💬 交流与反馈 / Feedback
+
 如果你在使用「深词光」或「樱词光」时遇到问题，或者有好点子想一起交流：
 
 - 💡 **功能建议 / 问题反馈**：[点击这里给我留言 (GitHub Issues)](https://github.com/linhong-cn/linhong-cn/issues/new)
+- 🏠 **个人站点**：[linhong-cn.github.io](https://linhong-cn.github.io/) — 文章、笔记与联系方式都在这里
 - 📱 **微信公众号**：搜索 **`深圳砖工`** 或 **`sz_brickwork`**
 
-<!-- 上传二维码图片到仓库 assets/wechat-qr.png 后，取消下面注释即可启用折叠二维码 -->
+<!-- 上传二维码图片到 assets/wechat-qr.png 后，取消下面注释即可启用折叠二维码 -->
 <!--
 <details>
 <summary>📷 点击展开微信公众号二维码</summary>
