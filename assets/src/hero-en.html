@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  /* Canvas is deliberately larger than GitHub's ~880px README column:
+     it is downsized to about 55%, so every font size here is ~1.8x the
+     size the reader finally sees. Small type in this file is intentional. */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1600px; height: 520px; overflow: hidden; }
+  body {
+    font-family: "SF Mono", Menlo, Consolas, monospace;
+    background: #05070d; color: #e6edf7; position: relative;
+  }
+
+  .glow {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(680px 420px at 4% 0%, rgba(34, 211, 238, .20), transparent 70%),
+      radial-gradient(880px 560px at 88% 104%, rgba(139, 92, 246, .22), transparent 66%),
+      radial-gradient(460px 300px at 102% -8%, rgba(236, 72, 153, .13), transparent 72%);
+  }
+  .grid {
+    position: absolute; inset: -44px;
+    background-image:
+      linear-gradient(rgba(148, 163, 184, .075) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, .075) 1px, transparent 1px);
+    background-size: 50px 50px;
+    -webkit-mask-image: radial-gradient(980px 600px at 20% 48%, #000 14%, transparent 82%);
+    mask-image: radial-gradient(980px 600px at 20% 48%, #000 14%, transparent 82%);
+  }
+  .streak {
+    position: absolute; top: -180px; left: 560px; width: 190px; height: 900px;
+    background: linear-gradient(90deg, transparent, rgba(125, 211, 252, .09), transparent);
+    transform: rotate(16deg);
+  }
+  /* offset brick wall — the 砖 in 砖工 */
+  .bricks {
+    position: absolute; right: -70px; bottom: -70px; width: 700px; height: 470px;
+    -webkit-mask-image: linear-gradient(205deg, transparent 6%, #000 76%);
+    mask-image: linear-gradient(205deg, transparent 6%, #000 76%);
+  }
+  .bricks i {
+    position: absolute; display: block; border-radius: 3px;
+    border: 1px solid rgba(251, 146, 60, .42);
+    background: linear-gradient(150deg, rgba(251, 146, 60, .15), rgba(251, 146, 60, .03));
+  }
+  .scan {
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(0deg, rgba(255,255,255,.026) 0 1px, transparent 1px 4px);
+  }
+  .vignette {
+    position: absolute; inset: 0;
+    background: radial-gradient(1240px 620px at 36% 46%, transparent 36%, rgba(4, 6, 11, .93) 100%);
+  }
+  .hairline {
+    position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(34,211,238,.95) 16%, rgba(139,92,246,.95) 50%, rgba(251,146,60,.85) 74%, transparent);
+  }
+  .bottomline {
+    position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, rgba(34,211,238,.55), rgba(236,72,153,.4) 44%, rgba(251,146,60,.5) 70%, transparent 92%);
+    opacity: .75;
+  }
+  .corner { position: absolute; width: 26px; height: 26px; }
+  .c1 { top: 20px; left: 20px; border-left: 2px solid rgba(34,211,238,.55); border-top: 2px solid rgba(34,211,238,.55); }
+  .c2 { bottom: 20px; right: 20px; border-right: 2px solid rgba(139,92,246,.55); border-bottom: 2px solid rgba(139,92,246,.55); }
+
+  .wrap {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 84px;
+  }
+  .left { width: 800px; }
+
+  .status {
+    display: flex; align-items: center; gap: 13px;
+    font-size: 20px; letter-spacing: .26em; color: #7a8aa2;
+    text-transform: uppercase; margin-bottom: 26px;
+  }
+  .dot { width: 11px; height: 11px; border-radius: 50%; background: #22d3ee;
+    box-shadow: 0 0 14px #22d3ee, 0 0 34px rgba(34,211,238,.75); }
+  .status .sep { color: #2f3948; }
+
+  .titlerow { display: flex; align-items: flex-end; gap: 26px; }
+  h1 {
+    width: fit-content;
+    font-family: "Inter", -apple-system, "Helvetica Neue", "PingFang SC", sans-serif;
+    font-size: 92px; font-weight: 800; line-height: .94; letter-spacing: .004em;
+    background: linear-gradient(96deg, #ffffff 2%, #dcf3ff 26%, #7dd3fc 56%, #a78bfa 86%, #f0abfc 100%);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .badge {
+    margin-bottom: 20px; font-size: 17px; letter-spacing: .2em; text-transform: uppercase;
+    color: #fdba74; border: 1px solid rgba(251,146,60,.5);
+    background: rgba(251,146,60,.11); padding: 8px 13px; border-radius: 3px; white-space: nowrap;
+  }
+  .latin { margin-top: 28px; font-size: 27px; letter-spacing: .175em; color: #8b9bb4; }
+  .latin b { color: #22d3ee; font-weight: 400; }
+  .rule {
+    width: 180px; height: 3px; margin: 26px 0 22px;
+    background: linear-gradient(90deg, #22d3ee, #8b5cf6 55%, rgba(251,146,60,.05));
+    box-shadow: 0 0 20px rgba(34,211,238,.6);
+  }
+  .tags { display: flex; gap: 11px; flex-wrap: wrap; }
+  .tag {
+    font-size: 19px; letter-spacing: .1em; color: #9fb0c9;
+    border: 1px solid rgba(148,163,184,.24); border-radius: 4px;
+    padding: 8px 13px; background: rgba(15, 23, 42, .55);
+  }
+  .tag.hot { color: #67e8f9; border-color: rgba(34,211,238,.45); background: rgba(34,211,238,.09); }
+  .coords { margin-top: 22px; font-size: 18px; letter-spacing: .17em; color: #4b5769; }
+  .coords s { text-decoration: none; color: #fb923c; opacity: .9; }
+
+  .term {
+    width: 560px; border-radius: 14px;
+    border: 1px solid rgba(34,211,238,.28);
+    background: linear-gradient(168deg, rgba(10,16,28,.95), rgba(6,10,18,.97));
+    box-shadow: 0 0 0 1px rgba(2,6,14,.9), 0 30px 74px rgba(0,0,0,.72),
+      0 0 64px rgba(34,211,238,.13), inset 0 1px 0 rgba(255,255,255,.07);
+    overflow: hidden;
+  }
+  .bar {
+    display: flex; align-items: center; gap: 9px;
+    padding: 15px 18px; border-bottom: 1px solid rgba(148,163,184,.12);
+    background: rgba(148,163,184,.04);
+  }
+  .bar i { width: 13px; height: 13px; border-radius: 50%; display: block; }
+  .bar i:nth-child(1) { background: #f87171; }
+  .bar i:nth-child(2) { background: #fbbf24; }
+  .bar i:nth-child(3) { background: #34d399; }
+  .bar span { margin-left: auto; font-size: 16px; letter-spacing: .12em; color: #586577; text-transform: uppercase; }
+  .body { padding: 24px 26px 26px; font-size: 23px; line-height: 1.92; }
+  .ln { white-space: pre; }
+  .p { color: #22d3ee; }
+  .c { color: #e6edf7; }
+  .m { color: #586577; }
+  .g { color: #34d399; }
+  .y { color: #fbbf24; }
+  .vk { color: #a78bfa; }
+  .caret {
+    display: inline-block; width: 12px; height: 24px; margin-left: 3px;
+    background: #22d3ee; vertical-align: -5px; box-shadow: 0 0 12px rgba(34,211,238,.95);
+  }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="grid"></div>
+  <div class="streak"></div>
+  <div class="bricks" id="bricks"></div>
+  <div class="scan"></div>
+  <div class="vignette"></div>
+  <div class="hairline"></div>
+  <div class="bottomline"></div>
+  <div class="corner c1"></div>
+  <div class="corner c2"></div>
+
+  <div class="wrap">
+    <div class="left">
+      <div class="status">
+        <span class="dot"></span>
+        <span>Shenzhen</span><span class="sep">/</span>
+        <span>CN</span><span class="sep">/</span>
+        <span>Online</span>
+      </div>
+      <div class="titlerow">
+        <h1>Brick Worker</h1>
+        <span class="badge">Brick × Code</span>
+      </div>
+      <div class="latin">KEEP&nbsp;BUILDING <b>—</b> SMALL&nbsp;USEFUL&nbsp;APPS</div>
+      <div class="rule"></div>
+      <div class="tags">
+        <span class="tag hot">HUGO</span>
+        <span class="tag">OINK</span>
+        <span class="tag">TYPESCRIPT</span>
+        <span class="tag">GITHUB&nbsp;PAGES</span>
+        <span class="tag">SMALL APPS</span>
+      </div>
+      <div class="coords">22.54°N <s>/</s> 114.06°E <s>/</s> UTC+8</div>
+    </div>
+
+    <div class="term">
+      <div class="bar"><i></i><i></i><i></i><span>~/linhong-cn.github.io</span></div>
+      <div class="body">
+        <div class="ln"><span class="p">$</span> <span class="c">whoami</span></div>
+        <div class="ln"><span class="m">→</span> <span class="c">Independent tinkerer</span></div>
+        <div class="ln"><span class="p">$</span> <span class="c">cat</span> <span class="vk">stack.txt</span></div>
+        <div class="ln"><span class="m">→</span> <span class="y">hugo</span> <span class="m">·</span> <span class="y">oink</span> <span class="m">·</span> <span class="y">typescript</span></div>
+        <div class="ln"><span class="p">$</span> <span class="c">hugo server</span> <span class="m">--port 1314</span></div>
+        <div class="ln"><span class="g">✓</span> <span class="m">built in 66 ms</span></div>
+        <div class="ln"><span class="p">$</span> <span class="caret"></span></div>
+      </div>
+    </div>
+  </div>
+
+<script>
+  (function () {
+    var host = document.getElementById('bricks'), BW = 134, BH = 60, GAP = 8, OFF = -54, TOP = 40, html = '';
+    for (var row = 0; row < 5; row++) {
+      var shift = (row % 2) ? (BW + GAP) / 2 : 0;
+      for (var col = 0; col < 6; col++) {
+        html += '<i style="left:' + (OFF + col * (BW + GAP) + shift) + 'px;top:' + (TOP + row * (BH + GAP)) +
+                'px;width:' + BW + 'px;height:' + BH + 'px"></i>';
+      }
+    }
+    host.innerHTML = html;
+  })();
+</script>
+</body>
+</html>
