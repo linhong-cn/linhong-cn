@@ -1,5 +1,9 @@
 <div align="center">
 
+**语言 / Languages：** **简体中文** ｜ [English](./README.en.md)
+
+<br />
+
 <!-- 顶部横幅：本地生成，1600×520，暗色 + 砖墙纹理，随 README 宽度缩放 -->
 <a href="https://linhong-cn.github.io/">
   <img src="https://raw.githubusercontent.com/linhong-cn/linhong-cn/main/assets/hero.jpg" width="100%" alt="深圳砖工 · Brick Worker · keep building" />
