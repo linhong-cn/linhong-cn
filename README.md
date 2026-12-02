@@ -14,11 +14,47 @@
     <img src="https://cdn.simpleicons.org/zhihu/0084FF" width="22" height="22" alt="知乎-深圳砖工" />
   </a>
   &nbsp;&nbsp;
+  <a href="https://linhong-cn.github.io/" title="个人站点 - linhong-cn.github.io">
+    <img src="https://cdn.simpleicons.org/googlechrome/0EA5E9" width="22" height="22" alt="个人站点" />
+  </a>
+  &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/wechat/07C160" width="22" height="22" title="微信公众号：深圳砖工 (sz_brickwork)" alt="微信公众号-深圳砖工" />
   <sub><code>sz_brickwork</code></sub>
 </p>
 
 </div>
+
+---
+
+---
+
+### 🌐 个人站点 / Personal Site
+
+<table>
+  <tr>
+    <td width="46%" valign="top">
+      <a href="https://linhong-cn.github.io/">
+        <img src="https://linhong-cn.github.io/images/social-card.png" alt="深圳砖工 · 个人站" width="100%" />
+      </a>
+    </td>
+    <td width="54%" valign="top">
+      <h3><a href="https://linhong-cn.github.io/">深圳砖工</a></h3>
+      <p>把做小应用时的想法、踩过的坑和长期有用的备忘沉淀下来的地方。中英双语，用 Hugo + OINK 搭，全文搜索，深浅色与六套外观可切换。</p>
+      <p>
+        <a href="https://linhong-cn.github.io/">
+          <img src="https://img.shields.io/badge/🌐_访问站点-0EA5E9?style=for-the-badge" alt="访问站点" />
+        </a>
+        <a href="https://linhong-cn.github.io/blog/">
+          <img src="https://img.shields.io/badge/📝_博客-334155?style=for-the-badge" alt="博客" />
+        </a>
+        <a href="https://linhong-cn.github.io/notes/">
+          <img src="https://img.shields.io/badge/📚_笔记-6366F1?style=for-the-badge" alt="笔记" />
+        </a>
+      </p>
+      <p><sub>站点源码：<a href="https://github.com/linhong-cn/linhong-cn.github.io">linhong-cn/linhong-cn.github.io</a> ｜ 英文版：<a href="https://linhong-cn.github.io/en/">Brick Worker</a></sub></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
