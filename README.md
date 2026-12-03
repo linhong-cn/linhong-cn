@@ -98,6 +98,21 @@
       <!-- <img src="./assets/sakurawordatlas.png" alt="樱词光界面预览" width="100%" /> -->
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📊 equity-trace · 个股投研报告生成器（港股 / A 股）</h3>
+      <p>本机单人、Docker 部署的确定性投研报告生成器：Python 确定性计算 + 双源交叉校验 + SHA-256 证据链追溯（Fact / Calculation / Claim）+ 预期修正雷达 + 估值敏感性矩阵，LLM 仅做文字归因，输出单文件交互式 HTML 报告（MIT 开源，仅供个人研究使用）。</p>
+      <p>
+        <a href="https://github.com/linhong-cn/equity-trace">
+          <img src="https://img.shields.io/badge/📦_仓库主页-334155?style=for-the-badge&logo=github" alt="仓库主页" />
+        </a>
+        <a href="https://github.com/linhong-cn/equity-trace/blob/main/LICENSE">
+          <img src="https://img.shields.io/badge/LICENSE-MIT-22C55E?style=for-the-badge" alt="MIT License" />
+        </a>
+      </p>
+      <img src="https://raw.githubusercontent.com/linhong-cn/equity-trace/main/docs/images/report_dark.png" alt="equity-trace 研报预览" width="100%" />
+    </td>
+  </tr>
 </table>
 
 ---

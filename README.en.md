@@ -98,6 +98,21 @@
       <!-- <img src="./assets/sakurawordatlas.png" alt="SakuraWordAtlas preview" width="100%" /> -->
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📊 equity-trace · HK &amp; A-Share Equity Research Report Generator</h3>
+      <p>A local-first, Docker-ready equity research generator: deterministic Python financial calculations, dual-source verification (AkShare + yfinance), SHA-256 evidence lineage (Fact / Calculation / Claim), revision radar, and valuation sensitivity grid. LLM only writes qualitative text; outputs a single-file interactive HTML report (MIT License, for personal research use).</p>
+      <p>
+        <a href="https://github.com/linhong-cn/equity-trace">
+          <img src="https://img.shields.io/badge/📦_Source-334155?style=for-the-badge&logo=github" alt="source" />
+        </a>
+        <a href="https://github.com/linhong-cn/equity-trace/blob/main/LICENSE">
+          <img src="https://img.shields.io/badge/LICENSE-MIT-22C55E?style=for-the-badge" alt="MIT License" />
+        </a>
+      </p>
+      <img src="https://raw.githubusercontent.com/linhong-cn/equity-trace/main/docs/images/report_dark.png" alt="equity-trace report preview" width="100%" />
+    </td>
+  </tr>
 </table>
 
 ---
